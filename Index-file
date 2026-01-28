@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>خماسية تاريخية | ستايل GOAL</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+:root{
+    --goal-green:#00ff6a;
+    --dark:#0b0b0b;
+    --dark2:#141414;
+    --text:#f2f2f2;
+    --muted:#bcbcbc;
+}
+*{box-sizing:border-box;}
+body{
+    margin:0;
+    font-family:Tahoma, Arial, sans-serif;
+    background:var(--dark);
+    color:var(--text);
+    line-height:1.9;
+}
+.header{
+    background:#000;
+    border-bottom:4px solid var(--goal-green);
+    padding:20px;
+}
+.header h1{
+    margin:0;
+    color:var(--goal-green);
+    font-size:32px;
+}
+.header span{
+    color:var(--muted);
+    font-size:14px;
+}
+.hero{
+    padding:70px 20px;
+    text-align:center;
+    background:linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.95));
+}
+.hero h2{
+    font-size:36px;
+    margin-bottom:15px;
+}
+.meta{
+    color:var(--muted);
+    font-size:15px;
+}
+.container{
+    max-width:950px;
+    margin:auto;
+    padding:50px 20px;
+}
+h3{
+    color:var(--goal-green);
+    margin-top:50px;
+}
+ul{
+    list-style:none;
+    padding:0;
+}
+ul li::before{
+    content:"■ ";
+    color:var(--goal-green);
+}
+.quote{
+    border-right:4px solid var(--goal-green);
+    padding:20px;
+    margin:40px 0;
+    font-style:italic;
+    color:#ddd;
+    background:var(--dark2);
+}
+.footer{
+    background:#000;
+    padding:25px;
+    text-align:center;
+    color:#888;
+    margin-top:60px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+<h1>GOAL STYLE</h1>
+<span>كرة القدم | المواهب الصاعدة</span>
+</div>
+
+<div class="hero">
+<h2>خماسية تاريخية</h2>
+<p class="meta">أحمد الشريف يكتب شهادة ميلاد نجم جديد في تتش الجزيرة</p>
+<p class="meta"><b>بقلم:</b> عمر عبد الله</p>
+</div>
+
+<div class="container">
+
+<p>
+في ليلة لم تكن عادية بملعب الأهلي بمدينة نصر، خطف أحمد الشريف، صانع ألعاب ومحور ارتكاز الهجوم لفريق الأهلي تحت 18 عاماً، الأنظار من الجميع، بعدما نجح في تسجيل “ميجا هاتريك” (5 أهداف) في شباك نادي الاتحاد السكندري، ليقود فريقه لانتصار عريض ويؤكد أنه مشروع نجم سوبر ينتظر فرصة الظهور مع الفريق الأول.
+</p>
+
+<h3>مهارة “رقم 10” بفاعلية الهداف</h3>
+<p>
+على الرغم من شغله لمركز خط الوسط الهجومي، إلا أن الشريف أظهر خلال اللقاء قدرات تهديفية يمتلكها كبار المهاجمين. لم تكن الأهداف الخمسة مجرد صدفة، بل جاءت نتيجة تحركات ذكية في المساحات وقدرة فائقة على قراءة اللعب، مما جعله الرجل الحر دائماً داخل منطقة جزاء زعيم الثغر.
+</p>
+
+<h3>كيف سجل الشريف خماسيته؟</h3>
+<ul>
+<li>التسديد من بعيد: مباغتة الحارس بكرات قوية من خارج منطقة الجزاء.</li>
+<li>الاختراق العميق: استغلال مهارته في المراوغة لضرب التكتلات الدفاعية.</li>
+<li>المتابعة الذكية: التواجد في المكان المناسب لإنهاء الهجمات المرتدة السريعة.</li>
+</ul>
+
+<h3>رؤية فنية: لماذا يعتبر أحمد الشريف مختلفاً؟</h3>
+<p>
+يرى مدربو قطاع الناشئين في النادي الأهلي أن أحمد الشريف لا يكتفي بالتسجيل فقط، بل هو عقل مدبر داخل الملعب. بصفته لاعب وسط هجومي، يتميز بالرؤية العريضة، والهدوء التام أمام المرمى، إضافة إلى دوره القيادي في توجيه زملائه والضغط العالي لاستعادة الكرة.
+</p>
+
+<div class="quote">
+ما فعله أحمد الشريف أمام الاتحاد ليس مجرد تألق عابر، بل هو رسالة واضحة للجهاز الفني للفريق الأول بأن قطاع الناشئين يمتلك جوهرة قادرة على صناعة الفارق.
+</div>
+
+<h3>طموح يتجاوز الناشئين</h3>
+<p>
+بهذه الخماسية، يرفع الشريف سقف التوقعات حول مستقبله. الجماهير الحمراء بدأت بالفعل تداول مقاطع أهدافه عبر منصات التواصل الاجتماعي، مطالبين بضرورة الحفاظ على هذه الموهبة وتصعيدها تدريجياً لاكتساب خبرات اللعب في المستويات العليا.
+</p>
+
+<p>
+يبقى السؤال الآن: متى نرى أحمد الشريف بقميص الفريق الأول في ستاد القاهرة؟  
+الإجابة قد تكون أقرب مما يتخيل الكثيرون إذا استمر بهذا المعدل التهديفي المرعب.
+</p>
+
+</div>
+
+<div class="footer">
+© Omar Abdallah — Sports Journalism Portfolio
+</div>
+
+</body>
+</html>
